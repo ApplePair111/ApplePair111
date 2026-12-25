@@ -15,7 +15,7 @@ class ApplePair111:
 		self.wm = "Hyprland (Caelestia)"
 		self.cats = ("Foggy ☁️", "Mimi 🟡⚪️", "Şanslı 🍀 (lucky in Turkish)")
 		self.dog = "Muffin (a blind husky)"
-		self.learning_languages = ("React (technically a framework but who cares)", "C", "C++")
+		self.learning_languages = ("Rust", "C", "C++")
     self.communicate_me_via = {"Email": "ApplePair111@proton.me", "website": "applepair111.xyz/contact-me"}
 
 	def greet(self):
